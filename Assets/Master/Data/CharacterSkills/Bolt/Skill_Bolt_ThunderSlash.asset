@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da80f341355672f4b9a288c0938cef4f, type: 3}
+  m_Name: Skill_Bolt_ThunderSlash
+  m_EditorClassIdentifier: Assembly-CSharp::RPGTest.Data.SkillData
+  skillName: Thunder Slash
+  category: 1
+  attackStyle: 3
+  mpCost: 15
+  damageMultiplier: 2.5
+  hitCount: 3
+  qteTimeWindow: 1
+  projectilePrefab: {fileID: 0}
+  castVFX: {fileID: 5627696518775099638, guid: 390cc74915d4a054bbd897e1885047a4, type: 3}
+  castSFX: {fileID: 8300000, guid: 1dabd037812bed242babbe28c8d4679d, type: 3}
+  hitVFX: {fileID: 5627696518775099638, guid: 390cc74915d4a054bbd897e1885047a4, type: 3}
+  hitSFX: {fileID: 8300000, guid: e1a75776f005439469f89a17a986c567, type: 3}
+  cutInPrefab: {fileID: 7238671735354618352, guid: d0335e3659e33f1498a8b7e0c5cb8630, type: 3}
+  cutInSFX: {fileID: 8300000, guid: eec3bf121b316d64ca1c8aac7573a2f4, type: 3}

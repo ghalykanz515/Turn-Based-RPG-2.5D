@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fbfb81bc9600444fbe25462d018a873, type: 3}
+  m_Name: H_Archer_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Archer
+  level: 1
+  characterPortrait: {fileID: 2000023055, guid: 9391f5bc81155294785d839d889f9d88, type: 3}
+  rectPosX: -0.0000038147
+  rectPosY: -45.5
+  rectWidth: 320
+  rectHeight: 320
+  battlePrefab: {fileID: 1113317592109801785, guid: 546fa060a85e47a43ab19dbdb0c196a2, type: 3}
+  overworldPrefab: {fileID: 4786323166559244995, guid: b5a45b8c61c179f469cac73f8805cd16, type: 3}
+  attackStyle: 1
+  projectilePrefab: {fileID: 284422390961630041, guid: a0d64a0ff97657146b566056c54beccb, type: 3}
+  maxHP: 100
+  maxMP: 50
+  attackPower: 15
+  speed: 20
+  specialCost: 25
+  sepcialDamageMultiplier: 3
+  normalHitCount: 1
+  specialHitCount: 3
+  currentHP: 60
+  currentMP: 40
+  rewardGold: 0
+  attackSFX: {fileID: 8300000, guid: e1a75776f005439469f89a17a986c567, type: 3}
+  specialChargeSFX: {fileID: 8300000, guid: eec3bf121b316d64ca1c8aac7573a2f4, type: 3}
+  specialChargeVFX: {fileID: 4115455537270748339, guid: 32cdb51fee857ae4bbb8aa33a73cfec5, type: 3}
+  specialHitVFX: {fileID: 6361997728236094490, guid: fd25cbdb7c54fa4478d443fd2bea4ef1, type: 3}
+  specialHitSFX: {fileID: 0}
+  teleportVFX: {fileID: 0}
+  teleportSFX: {fileID: 0}
+  specialCutInPrefab: {fileID: 7238671735354618352, guid: b15fc98773a136e4a8690441f2f039e1, type: 3}
+  blockMPCost: 5
+  parryMPCost: 3
+  blockDamageDiscount: 0.5
+  blockVFX: {fileID: 0}
+  blockSFX: {fileID: 0}
+  parryVFX: {fileID: 0}
+  parrySFX: {fileID: 0}
+  allowTargetToBlock: 1
+  allowTargetToParry: 0
+  qteTimeWindow: 1.5

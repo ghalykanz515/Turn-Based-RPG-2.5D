@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fbfb81bc9600444fbe25462d018a873, type: 3}
+  m_Name: H_Bolt_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Bolt
+  level: 1
+  characterPortrait: {fileID: 1149939067, guid: 6d8dbd37ec60a2045aff33823501dabd, type: 3}
+  rectPosX: -5
+  rectPosY: -65
+  rectWidth: 675
+  rectHeight: 675
+  battlePrefab: {fileID: 2215990996928827386, guid: 06ca04e85729bea4aa210650892161ae, type: 3}
+  overworldPrefab: {fileID: 7984578385595452244, guid: 04e822d8bc58b394390250065b2bb4b9, type: 3}
+  maxHP: 100
+  maxMP: 50
+  attackPower: 15
+  speed: 20
+  skills:
+  - {fileID: 11400000, guid: 2631fbefbf2168f41bc92557c2855121, type: 2}
+  - {fileID: 11400000, guid: 08e97000ce41b1a43853b72060bf1d51, type: 2}
+  currentHP: 15
+  currentMP: 35
+  rewardGold: 0
+  defenseType: 2
+  blockMPCost: 5
+  parryMPCost: 10
+  blockDamageDiscount: 0.5
+  blockVFX: {fileID: 0}
+  blockSFX: {fileID: 0}
+  parryVFX: {fileID: 7904898002847524615, guid: 4a106c388a63cf9488de40b80ec57566, type: 3}
+  parrySFX: {fileID: 8300000, guid: 958408b32ccf3714ea02821877b0870c, type: 3}

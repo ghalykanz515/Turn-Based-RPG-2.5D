@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fbfb81bc9600444fbe25462d018a873, type: 3}
+  m_Name: E_Bat_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Bat
+  level: 1
+  characterPortrait: {fileID: 0}
+  rectPosX: 0
+  rectPosY: 0
+  rectWidth: 0
+  rectHeight: 0
+  battlePrefab: {fileID: 465652359060056832, guid: da93a65a72c769542984cd898690bdcf, type: 3}
+  overworldPrefab: {fileID: 0}
+  maxHP: 50
+  maxMP: 50
+  attackPower: 7
+  speed: 25
+  skills:
+  - {fileID: 11400000, guid: 90aed0adf0dce6941879b2fa360152d9, type: 2}
+  - {fileID: 11400000, guid: c81ea9fa99aa0e64db4edd7d449b78b5, type: 2}
+  currentHP: 0
+  currentMP: 100
+  rewardGold: 30
+  defenseType: 3
+  blockMPCost: 5
+  parryMPCost: 10
+  blockDamageDiscount: 0.5
+  blockVFX: {fileID: 0}
+  blockSFX: {fileID: 0}
+  parryVFX: {fileID: 0}
+  parrySFX: {fileID: 0}

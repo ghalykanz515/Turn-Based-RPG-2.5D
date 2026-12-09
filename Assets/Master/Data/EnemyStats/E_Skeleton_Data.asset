@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fbfb81bc9600444fbe25462d018a873, type: 3}
+  m_Name: E_Skeleton_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Skeleton
+  level: 1
+  characterPortrait: {fileID: 0}
+  rectPosX: 0
+  rectPosY: 0
+  rectWidth: 0
+  rectHeight: 0
+  battlePrefab: {fileID: 5616154744646422798, guid: e9df41bb8b5e4394ca3222e7f31c6862, type: 3}
+  overworldPrefab: {fileID: 0}
+  maxHP: 50
+  maxMP: 50
+  attackPower: 10
+  speed: 12
+  skills:
+  - {fileID: 11400000, guid: 4d6c599244641c14fbd474cf165a11ea, type: 2}
+  - {fileID: 11400000, guid: 9b8f998c36f3f004d8859223377edb8d, type: 2}
+  currentHP: 0
+  currentMP: 100
+  rewardGold: 50
+  defenseType: 3
+  blockMPCost: 5
+  parryMPCost: 10
+  blockDamageDiscount: 0.5
+  blockVFX: {fileID: 0}
+  blockSFX: {fileID: 0}
+  parryVFX: {fileID: 0}
+  parrySFX: {fileID: 0}

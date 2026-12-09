@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fbfb81bc9600444fbe25462d018a873, type: 3}
+  m_Name: H_Wizzy_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Wizzy
+  level: 1
+  characterPortrait: {fileID: 598769650, guid: 97072ab77551edc46a3d5279651b6f34, type: 3}
+  rectPosX: 14
+  rectPosY: -34
+  rectWidth: 491.4893
+  rectHeight: 404.2553
+  battlePrefab: {fileID: 8791437384175724722, guid: 3db81d8c40c134645ad4ff55123fd7d3, type: 3}
+  overworldPrefab: {fileID: 9002042913119212921, guid: 83e200010a90b4b45b4fe813468cee6a, type: 3}
+  maxHP: 100
+  maxMP: 50
+  attackPower: 15
+  speed: 20
+  hpPerLevel: 20
+  mpPerLevel: 10
+  attackPerLevel: 5
+  upgradeCostPerLevel: 1000
+  skills:
+  - {fileID: 11400000, guid: f20f39f314ae0004b9ed2b864aafdc25, type: 2}
+  - {fileID: 11400000, guid: 01dd99706e751df4dbadd1b13769e79d, type: 2}
+  rewardGold: 0
+  defenseType: 3
+  blockMPCost: 5
+  parryMPCost: 10
+  blockDamageDiscount: 0.5
+  blockVFX: {fileID: 0}
+  blockSFX: {fileID: 0}
+  parryVFX: {fileID: 0}
+  parrySFX: {fileID: 0}

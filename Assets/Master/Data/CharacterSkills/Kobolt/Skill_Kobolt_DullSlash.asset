@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da80f341355672f4b9a288c0938cef4f, type: 3}
+  m_Name: Skill_Kobolt_DullSlash
+  m_EditorClassIdentifier: Assembly-CSharp::RPGTest.Data.SkillData
+  skillName: Dull Slash
+  category: 1
+  attackStyle: 0
+  mpCost: 15
+  damageMultiplier: 2.5
+  hitCount: 3
+  qteTimeWindow: 1
+  projectilePrefab: {fileID: 0}
+  castVFX: {fileID: 4115455537270748339, guid: 6555300494081614fa6b6a823cca9f64, type: 3}
+  castSFX: {fileID: 0}
+  hitVFX: {fileID: 7904898002847524615, guid: 4a106c388a63cf9488de40b80ec57566, type: 3}
+  hitSFX: {fileID: 8300000, guid: e1a75776f005439469f89a17a986c567, type: 3}
+  cutInPrefab: {fileID: 2838559970383192786, guid: 0a5fef6ed5717a041add201315e5cc13, type: 3}
+  cutInSFX: {fileID: 8300000, guid: eec3bf121b316d64ca1c8aac7573a2f4, type: 3}

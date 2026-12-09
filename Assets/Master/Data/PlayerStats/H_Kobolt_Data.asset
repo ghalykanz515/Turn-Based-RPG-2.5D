@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fbfb81bc9600444fbe25462d018a873, type: 3}
+  m_Name: H_Kobolt_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Kobolt
+  level: 1
+  characterPortrait: {fileID: -1545823334, guid: 37da6916372cb17489ff41a1d6c49f3e, type: 3}
+  rectPosX: -10
+  rectPosY: -18
+  rectWidth: 92.5712
+  rectHeight: 92.5712
+  battlePrefab: {fileID: 8389767754449404859, guid: c1e576cfc6ec1f840baf66565bd1c88d, type: 3}
+  overworldPrefab: {fileID: 8538349383802886291, guid: ac06f4a783f7c024daf79f3691dcb6bf, type: 3}
+  maxHP: 100
+  maxMP: 50
+  attackPower: 15
+  speed: 18
+  hpPerLevel: 20
+  mpPerLevel: 10
+  attackPerLevel: 5
+  upgradeCostPerLevel: 1000
+  skills:
+  - {fileID: 11400000, guid: c8450d7e3229ef246b833f2b424525e5, type: 2}
+  - {fileID: 11400000, guid: 84977bf2884b5954ba2fd431d739ecbd, type: 2}
+  rewardGold: 0
+  defenseType: 3
+  blockMPCost: 5
+  parryMPCost: 10
+  blockDamageDiscount: 0.5
+  blockVFX: {fileID: 0}
+  blockSFX: {fileID: 0}
+  parryVFX: {fileID: 0}
+  parrySFX: {fileID: 0}
